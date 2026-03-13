@@ -4,6 +4,7 @@
         "target": "es2015",
         "alwaysStrict": true,
         "noImplicitAny": true,
+        "skipLibCheck": true,
         "noImplicitThis": true,
         "sourceMap": false,
         "noUnusedLocals": true,

@@ -216,7 +216,7 @@ export class StateGalleryManager {
     private async fetchSnapshot(filename: string): Promise<string> {
         const url = combineUrl(this.options.ServerUrl, `${filename}.molj`);
         const data = await this.plugin.runTask(this.plugin.fetch({ url, type: 'string' }));
-        return data;
+        return data as unknown as string;
     }
     /** Get MOLJ state for the image (get from cache or fetch from API) */
     async getSnapshot(filename: string): Promise<string> {

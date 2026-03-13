@@ -63,6 +63,7 @@ const InitParamsLoadingActions: AttributeLoadingActions<Partial<InitParams>> = {
     'hide-animation-icon': pushItem('hideCanvasControls', 'animation'),
     'hide-control-toggle-icon': pushItem('hideCanvasControls', 'controlToggle'),
     'hide-control-info-icon': pushItem('hideCanvasControls', 'controlInfo'),
+    'hide-xr-icon': pushItem('hideCanvasControls', 'xr'),
     'sequence-panel': setBool('sequencePanel'),
     'pdbe-link': setBool('pdbeLink'),
     'loading-overlay': setBool('loadingOverlay'),
