@@ -4,7 +4,7 @@
 // (from molstar/lib/mol-plugin-ui/skin/*.scss or molstar/lib/mol-plugin-ui/skin/colors/*.scss)
 
 .msp-plugin {
-    @import 'molstar/lib/mol-plugin-ui/skin/base/variables.scss';
+    @import 'molstar/lib/mol-plugin-ui/skin/base/_vars.scss';
 
     ::-webkit-scrollbar-thumb {
         background-color: #80808080;
